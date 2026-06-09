@@ -1,0 +1,296 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* --- ESTILOS DEL HEADER --- */
+/* --- ESTILOS DEL HEADER COMPACTO: MARCA IZQUIERDA / MENÚ DERECHA --- */
+/* --- ESTILOS DEL HEADER COMPACTO Y FORMAL --- */
+header {
+    background-color: #00abfa; /* El color celeste de tu imagen */
+    color: #ffffff;
+    padding: 0.6rem 0; /* Mantiene la barra delgada */
+    position: relative;
+    z-index: 2;
+}
+
+/* Contenedor general: Mantiene los dos bloques principales a los extremos */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Lado izquierdo: Logo y eslogan en una sola fila horizontal */
+.brand-left-group {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem; /* Espacio entre el logo y el eslogan */
+}
+
+/* Control de tu imagen de logotipo */
+.header-logo-img {
+    height: 38px;
+    width: auto;
+    display: block;
+}
+
+/* Estilo para tu eslogan al lado del logotipo */
+.brand-left-group .header-slogan {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    letter-spacing: 0.3px;
+    font-weight: normal;
+}
+
+/* Lado derecho: Apila el nombre arriba y el menú abajo */
+.nav-right-vertical-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinea los textos a la derecha uno sobre otro */
+    gap: 0.3rem; /* Espacio entre Oralai y los enlaces */
+}
+
+/* Nombre de la app arriba del menú */
+.nav-right-vertical-box h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    line-height: 1;
+}
+
+/* Menú de navegación abajo de Oralai */
+header nav {
+    display: flex;
+    gap: 1.2rem; /* Separación entre Inicio, Buscar, Mensajes */
+}
+
+header nav a {
+    color: rgba(0, 0, 0, 0.9);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+header nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+/* --- ESTILOS DEL CONTENIDO --- */
+main {
+    flex: 1;
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+   
+}
+
+/* --- ESTILOS DEL FOOTER --- */
+/* --- ESTILOS DEL FOOTER MEJORADO --- */
+/* --- ESTILOS DEL FOOTER MODERNO Y COMPACTO --- */
+footer {
+    background-color: #050505; /* El tono oscuro*/
+    color: #cbd5e1;
+    padding: 1.2rem 0 0.8rem 0; 
+    position: relative;
+    z-index: 10;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Distribución de las columnas en una sola fila compacta */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    gap: 1.5rem; /* Menos separación entre columnas */
+    padding-bottom: 1rem; /* Línea divisoria más alta */
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px; 
+}
+
+.footer-logo {
+    color: #29b6f6; /* Tu color celeste */
+    margin: 0 0 0.4rem 0; /* REDUCIDO: Menos espacio abajo del logo */
+    font-size: 1.2rem; /* Más pequeño y fino */
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    margin: 0 0 0.5rem 0; /* REDUCIDO: Títulos más pegados a su contenido */
+    font-size: 0.95rem;
+    border-bottom: 2px solid #01aaff; 
+    display: inline-block;
+    padding-bottom: 2px;
+}
+
+.footer-col p {
+    font-size: 0.8rem; /* Letra un poco más pequeña para ahorrar espacio */
+    line-height: 1.4; /* Texto más compacto */
+    margin: 0 0 0.3rem 0;
+}
+
+/* Estilos para la lista de enlaces */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.3rem; /* REDUCIDO: Enlaces más juntos verticalmente */
+}
+
+.footer-col ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #0baffb;
+    text-decoration: underline;
+}
+
+/* Área de derechos reservados al fondo */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08); /* Línea divisoria muy sutil */
+    padding-top: 0.8rem; /* REDUCIDO */
+    text-align: center; 
+    font-size: 0.75rem;
+    color: #94a3b8;
+}
+
+
+
+
+
+#hero {
+    min-height: 100vh; /* Ajusta la altura según tus necesidades */
+    position: relative;
+
+}
+video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que el video cubra todo el área sin distorsión */
+
+}
+.capa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Capa semitransparente para mejorar la legibilidad */
+   opacity: 0.5; /* Ajusta la opacidad según tus necesidades */
+   mix-blend-mode: overlay; /* Mezcla la capa con el video para un efecto más suave */
+}
+
+@media (max-width: 580px) {
+    /* Ajustes del Footer (Los que ya tienes perfectos) */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    .footer-col h4 {
+        display: inline-block;
+    }
+
+    /* CAMBIO EXTRA: Ajustes del Header para celular */
+    .header-container {
+        text-align: center;
+    }
+    header nav {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+    header nav a {
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
+    /* CAMBIO EXTRA: Ajustes del Chat para celular */
+    .chat-wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+    .chat-sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #eef2f5;
+        max-height: 150px;
+        overflow-y: auto;
+    }
+    .chat-window {
+        width: 100%;
+        height: 350px;
+    }
+    main {
+        padding: 1rem;
+    }
+} 
+
+
+/* Contenedor vertical para alinear la imagen y el eslogan en el mismo eje */
+.brand-vertical-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el eslogan exactamente abajo del logo */
+    text-align: center;
+    gap: 0.3rem; /* Espacio en blanco sutil entre el logo y el texto */
+}
+
+/* Control del tamaño de tu imagen de logotipo */
+.header-logo-img {
+    height: 70px; /* Ajusta los píxeles según qué tan grande quieras que se vea */
+    width: auto;
+    display: block;
+}
+
+/* Estilo para el eslogan en chiquito abajo del logotipo */
+.header-slogan {
+    font-size: 1.5rem;
+    color: #94a3b8; /* Gris tecnológico que hace contraste */
+    margin: 0;
+    letter-spacing: 0.5px;
+    font-weight: normal;
+}
+
+/* Asegura que el contenedor general del header los separe (Marca a la izquierda, menú a la derecha) */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5rem 2rem;
+}
